@@ -2,7 +2,11 @@ server:
   port: 8080
 spring:
   application:
+<<<<<<< HEAD
+    name: "autenticacion-crediya-ms"
+=======
     name: "Crediya"
+>>>>>>> origin/main
   devtools:
     add-properties: false
   h2:
@@ -12,12 +16,23 @@ spring:
   profiles:
     include: null
   datasource:
+<<<<<<< HEAD
+    url: "jdbc:h2:file:./data/crediya-db;AUTO_SERVER=TRUE"
+=======
     url: "jdbc:h2:mem:test"
+>>>>>>> origin/main
     username: "sa"
     password: ""
     driverClassName: "org.h2.Driver"
   jpa:
     databasePlatform: "org.hibernate.dialect.H2Dialect"
+<<<<<<< HEAD
+springdoc:
+  swagger-ui.path: "/v3/swagger-ui.html"
+  api-docs.path: "/v3/api-docs"
+  show-actuator: true
+=======
+>>>>>>> origin/main
 management:
   endpoints:
     web:
@@ -29,3 +44,9 @@ management:
         enabled: true
 cors:
   allowed-origins: "http://localhost:4200,http://localhost:8080"
+<<<<<<< HEAD
+logging:
+  level:
+    co.com.bancolombia: DEBUG
+=======
+>>>>>>> origin/main

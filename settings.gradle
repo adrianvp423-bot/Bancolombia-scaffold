@@ -5,7 +5,14 @@ pluginManagement {
 }
 
 plugins {
+<<<<<<< HEAD
+    id 'co.com.bancolombia.cleanArchitecture.settings' version '5.0.2'
+}
+
+rootProject.name = 'autenticacion-crediya-ms'
+=======
     id 'co.com.bancolombia.cleanArchitecture.settings' version '5.0.0-beta1'
 }
 
 rootProject.name = 'Crediya'
+>>>>>>> origin/main
